@@ -32,5 +32,7 @@ repo init -u https://github.com/Halium/android -b halium-5.1
 ```
 git clone https://github.com/z3ntu/local_manifests /build/halium/android/.repo/local_manifests
 chown -R jenkins:jenkins /build/halium/android/
+mkdir -p /build/halium/out
+chown -R jenkins:jenkins /build/halium/out
 gpasswd -a jenkins docker
 ```
