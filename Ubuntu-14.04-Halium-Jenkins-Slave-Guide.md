@@ -20,7 +20,9 @@ apt-get install openjdk-8-jre-headless
 ```
 curl https://storage.googleapis.com/git-repo-downloads/repo > /usr/local/bin/repo
 chmod +x /usr/local/bin/repo
-# Set up the source tree
+```
+## Set up the source tree
+```
 mkdir -p /build/halium/android
 git clone https://github.com/z3ntu/halium-scripts.git /build/halium/scripts -b python34
 cd /build/halium/android
